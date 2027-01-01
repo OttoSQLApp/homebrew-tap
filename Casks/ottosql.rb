@@ -1,6 +1,6 @@
 cask "ottosql" do
-  version "0.5.0"
-  sha256 "9c9fd46f85b9573488412a2cff05db61138412801aac78fcc7a6e7b67b9b77e5"
+  version "0.5.1"
+  sha256 "14e1b959b75a26cb17d044bc89fe310e54d8dc782e276dd1239d0121d8ebbf1a"
 
   url "https://github.com/OttoSQLApp/OttoSQL/releases/download/v#{version}/OttoSQL.dmg"
   name "OttoSQL"

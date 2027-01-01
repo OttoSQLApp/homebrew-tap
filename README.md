@@ -1,6 +1,6 @@
 # Homebrew tap for OttoSQL
 
-[OttoSQL](https://ottosql.com) is an AI-first database client in pure Rust. Its code is at
+[OttoSQL](https://ottosql.com) is an AI-first database client in Rust. Its code is at
 [OttoSQLApp/OttoSQL](https://github.com/OttoSQLApp/OttoSQL). To install it on a Mac, Apple silicon or
 Intel:
 
